@@ -2,7 +2,7 @@ plugins {
     id("java")
     id("checkstyle")
     id("com.github.spotbugs") version "6.4.4"
-    id("com.diffplug.spotless") version "8.0.0"
+    id("com.diffplug.spotless") version "8.1.0"
     id("net.ltgt.errorprone") version "4.3.0"
     id("pmd")
 }
